@@ -8,8 +8,8 @@ Welcome to the MaoBoLiWithSearchBar wiki!
 
 ###项目截图
 
-![1](https://github.com/Cellphoness/项目截图/1.png)
+![图片1](https://github.com/Cellphoness/MaoBoLiWithSearchBar/raw/master/screenshot/1.png)
 
-![2](https://github.com/Cellphoness/项目截图/2.png)
+![图片2](https://github.com/Cellphoness/MaoBoLiWithSearchBar/raw/master/screenshot/2.png)
 
-![3](https://github.com/Cellphoness/项目截图/3.png)
+![图片3](https://github.com/Cellphoness/MaoBoLiWithSearchBar/raw/master/screenshot/3.png)
